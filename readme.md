@@ -71,3 +71,9 @@ Contributions are what make the open source community such an amazing place to b
 ## [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
 
 Distributed under the MIT License. See `LICENSE` for more information.
+
+## Development log
+
+### 2026-05-31
+- Fix the state reset so the cost is paid once instead of once per page.
+- Harden the health endpoint so the same input no longer produces two different results.
