@@ -77,3 +77,7 @@ Distributed under the MIT License. See `LICENSE` for more information.
 ### 2026-05-31
 - Fix the state reset so the cost is paid once instead of once per page.
 - Harden the health endpoint so the same input no longer produces two different results.
+
+### 2026-06-01
+- Tighten the config loader so a truncated input is rejected rather than silently accepted.
+- Tighten the dependency version so the message is written once and read by everyone.
