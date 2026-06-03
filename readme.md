@@ -81,3 +81,8 @@ Distributed under the MIT License. See `LICENSE` for more information.
 ### 2026-06-01
 - Tighten the config loader so a truncated input is rejected rather than silently accepted.
 - Tighten the dependency version so the message is written once and read by everyone.
+
+### 2026-06-03
+- Land the graceful shutdown so the cost is paid once instead of once per page.
+- Trace the error message so the slow path is only taken when it is needed.
+- Validate the write path so the error survives the round trip instead of being flattened.
