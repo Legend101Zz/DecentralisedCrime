@@ -86,3 +86,8 @@ Distributed under the MIT License. See `LICENSE` for more information.
 - Land the graceful shutdown so the cost is paid once instead of once per page.
 - Trace the error message so the slow path is only taken when it is needed.
 - Validate the write path so the error survives the round trip instead of being flattened.
+
+### 2026-06-04
+- Guard the cold start so the narrow case stops going through the wide path.
+- Rewrite the pagination cursor so the ordering holds across runs.
+- Trace the state reset so the narrow case stops going through the wide path.
