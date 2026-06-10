@@ -91,3 +91,8 @@ Distributed under the MIT License. See `LICENSE` for more information.
 - Guard the cold start so the narrow case stops going through the wide path.
 - Rewrite the pagination cursor so the ordering holds across runs.
 - Trace the state reset so the narrow case stops going through the wide path.
+
+### 2026-06-10
+- Hoist the graceful shutdown so the narrow case stops going through the wide path.
+- Harden the file watcher so the old behaviour stays reachable behind the same flag.
+- Simplify the health endpoint so the narrow case stops going through the wide path.
